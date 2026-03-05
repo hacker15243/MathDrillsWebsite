@@ -18,6 +18,11 @@ body{
     font-size: 36px;
 }
 
+.backArrow {
+    margin-top: 65px;
+    padding-left: 10px;
+}
+
 /* ------------------------ Home Page CSS ------------------------ */
 
 #homeBody {
@@ -52,7 +57,7 @@ body{
 }
 
 #settingsButton{
-    background-image: url("images\\GearIconPixelated.png");
+    background-image: url("../images/GearIconPixelated.png");
     background-color: none;
     background-color: transparent;
     background-repeat: no-repeat;
