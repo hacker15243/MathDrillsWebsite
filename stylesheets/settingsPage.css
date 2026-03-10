@@ -18,12 +18,7 @@ body{
     /* align-items: center; */
 }
 
-.title{
-    text-align: center;
-    font-family: "Pixelify Sans", serif;
-    font-weight: normal;
-    font-size: 36px;
-}
+
 
 .backArrow {
     margin: 10px;
@@ -41,9 +36,33 @@ body{
 }
 
 .backArrow:hover{
-    /* color: #9CADCE; */
-    /* font-size: 35px; */
-    /* font-size: 2vw; */
-
     cursor: pointer;
+}
+
+
+.header{
+    display: flex;
+    /* justify-content: sp; */
+    align-items: flex-start;
+    /* height: 90%; */
+    /* background-color: lightsteelblue; */
+}
+
+
+.title{
+    /* object-position: center; */
+    
+    /* left: %; */
+    /* text-align: center; */
+    font-family: "Pixelify Sans", serif;
+    font-weight: normal;
+    font-size: 36px;
+    margin-top: 0px;
+    padding: 0;
+    
+    /* background-color: pink; */
+
+    position: absolute;
+    right:45%;
+    /* right:50%; */
 }
